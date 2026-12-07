@@ -231,7 +231,7 @@
       <a name="width" val="3" />
       <a name="label" val="ld7813b9f" />
     </comp>
-    <comp loc="(780,270)" name="cc35bf212" />
+    <comp loc="(780,270)" name="Instruction_Decode" />
     <comp lib="0" loc="(2440,160)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="5" />
@@ -244,15 +244,15 @@
     <comp lib="0" loc="(2080,480)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="laa7b6441" />
+      <a name="label" val="operand_rt" />
     </comp>
     <comp lib="0" loc="(1380,640)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="le344fab8" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1790,340)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="le344fab8" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(4070,930)" name="Pin">
       <a name="facing" val="west" />
@@ -261,7 +261,7 @@
     </comp>
     <comp lib="0" loc="(1280,560)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="l1ef80486" />
+      <a name="label" val="register_write" />
     </comp>
     <comp lib="0" loc="(3280,560)" name="Tunnel">
       <a name="facing" val="north" />
@@ -271,7 +271,7 @@
     <comp lib="0" loc="(1280,500)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="5" />
-      <a name="label" val="l646aef05" />
+      <a name="label" val="register_destination" />
     </comp>
     <comp lib="2" loc="(1740,1090)" name="Multiplexer">
       <a name="width" val="32" />
@@ -285,7 +285,7 @@
     <comp lib="0" loc="(3880,420)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l2e4d97ee" />
+      <a name="label" val="instruction_word" />
     </comp>
     <comp lib="0" loc="(3110,170)" name="Bit Extender">
       <a name="in_width" val="5" />
@@ -311,7 +311,7 @@
     </comp>
     <comp lib="0" loc="(180,310)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="lfa7e9640" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(180,470)" name="Splitter">
       <a name="fanout" val="6" />
@@ -371,14 +371,14 @@
     </comp>
     <comp lib="0" loc="(1770,750)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l0a76a8bd" />
+      <a name="label" val="next_address" />
     </comp>
     <comp lib="0" loc="(1270,740)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="3" />
       <a name="label" val="ld043197b" />
     </comp>
-    <comp loc="(2120,420)" name="c32be27ff" />
+    <comp loc="(2120,420)" name="Branch_Compare" />
     <comp lib="0" loc="(1610,1640)" name="Constant">
       <a name="width" val="3" />
       <a name="value" val="0x3" />
@@ -391,7 +391,7 @@
       <a name="width" val="3" />
       <a name="label" val="l78c9a052" />
     </comp>
-    <comp loc="(150,200)" name="c3173d1b7" />
+    <comp loc="(150,200)" name="Program_Counter" />
     <comp lib="0" loc="(1280,210)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
@@ -410,7 +410,7 @@
     <comp lib="0" loc="(110,230)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l0a76a8bd" />
+      <a name="label" val="next_address" />
     </comp>
     <comp lib="0" loc="(1610,1500)" name="Tunnel">
       <a name="facing" val="east" />
@@ -424,20 +424,20 @@
     <comp lib="0" loc="(2080,450)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l3a27a5ec" />
+      <a name="label" val="operand_rs" />
     </comp>
     <comp lib="0" loc="(1720,1630)" name="Tunnel">
       <a name="label" val="lf898babe" />
     </comp>
     <comp lib="0" loc="(2420,1090)" name="Tunnel">
       <a name="width" val="5" />
-      <a name="label" val="l646aef05" />
+      <a name="label" val="register_destination" />
     </comp>
-    <comp loc="(2120,170)" name="c21b08734" />
+    <comp loc="(2120,170)" name="Next_PC" />
     <comp lib="0" loc="(120,470)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l2e4d97ee" />
+      <a name="label" val="instruction_word" />
     </comp>
     <comp lib="0" loc="(3890,1130)" name="Tunnel">
       <a name="facing" val="east" />
@@ -455,7 +455,7 @@
       <a name="label" val="ld956a2f5" />
     </comp>
     <comp lib="0" loc="(1770,1380)" name="Tunnel">
-      <a name="label" val="l1ef80486" />
+      <a name="label" val="register_write" />
     </comp>
     <comp lib="0" loc="(1480,1380)" name="Tunnel">
       <a name="facing" val="east" />
@@ -473,7 +473,7 @@
     <comp lib="0" loc="(3890,730)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="5" />
-      <a name="label" val="l646aef05" />
+      <a name="label" val="register_destination" />
     </comp>
     <comp lib="0" loc="(2770,190)" name="Tunnel">
       <a name="width" val="5" />
@@ -510,12 +510,12 @@
     <comp lib="0" loc="(3890,830)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l50f6b33e" />
+      <a name="label" val="register_data" />
     </comp>
     <comp lib="0" loc="(410,230)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="lb6f809a1" />
+      <a name="label" val="fetch_address" />
     </comp>
     <comp lib="2" loc="(3300,200)" name="Multiplexer">
       <a name="select" val="3" />
@@ -529,18 +529,18 @@
     </comp>
     <comp lib="0" loc="(1760,340)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="lfa7e9640" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1470,470)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="laa7b6441" />
+      <a name="label" val="operand_rt" />
     </comp>
     <comp lib="0" loc="(4070,630)" name="Pin">
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="label" val="RegWrite" />
     </comp>
-    <comp loc="(1730,420)" name="c2b644b47" />
+    <comp loc="(1730,420)" name="Extend_Immediate" />
     <comp lib="0" loc="(2470,410)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
@@ -571,7 +571,7 @@
       <a name="label" val="l2c93997a" />
     </comp>
     <comp lib="0" loc="(270,100)" name="Tunnel">
-      <a name="label" val="lfa7e9640" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(380,470)" name="Tunnel">
       <a name="width" val="5" />
@@ -580,7 +580,7 @@
     <comp lib="0" loc="(2530,430)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l3a27a5ec" />
+      <a name="label" val="operand_rs" />
     </comp>
     <comp lib="0" loc="(1030,750)" name="Tunnel">
       <a name="label" val="lba0dd51a" />
@@ -600,11 +600,11 @@
     </comp>
     <comp lib="0" loc="(2420,750)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="la2110696" />
+      <a name="label" val="memory_address" />
     </comp>
     <comp lib="0" loc="(2420,1260)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l50f6b33e" />
+      <a name="label" val="register_data" />
     </comp>
     <comp lib="2" loc="(2390,1090)" name="Multiplexer">
       <a name="width" val="5" />
@@ -612,16 +612,16 @@
     </comp>
     <comp lib="0" loc="(3890,930)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="l88b05d03" />
+      <a name="label" val="memory_write" />
     </comp>
     <comp lib="0" loc="(2100,750)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l8a13c964" />
+      <a name="label" val="execute_result" />
     </comp>
     <comp lib="0" loc="(1690,200)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="la2110696" />
+      <a name="label" val="memory_address" />
     </comp>
     <comp lib="0" loc="(1610,1520)" name="Constant">
       <a name="width" val="3" />
@@ -639,12 +639,12 @@
     </comp>
     <comp lib="0" loc="(250,310)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="le344fab8" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(3890,1030)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="la2110696" />
+      <a name="label" val="memory_address" />
     </comp>
     <comp lib="2" loc="(1740,750)" name="Multiplexer">
       <a name="width" val="32" />
@@ -704,12 +704,12 @@
     <comp lib="0" loc="(2500,420)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l8d6eaa94" />
+      <a name="label" val="sequential_address" />
     </comp>
     <comp lib="0" loc="(3880,520)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="lb6f809a1" />
+      <a name="label" val="fetch_address" />
     </comp>
     <comp lib="2" loc="(3300,450)" name="Multiplexer">
       <a name="select" val="3" />
@@ -723,7 +723,7 @@
     </comp>
     <comp lib="0" loc="(300,230)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="lb6f809a1" />
+      <a name="label" val="fetch_address" />
     </comp>
     <comp lib="0" loc="(2080,320)" name="Tunnel">
       <a name="facing" val="east" />
@@ -737,14 +737,14 @@
     <comp lib="0" loc="(3020,410)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="laa7b6441" />
+      <a name="label" val="operand_rt" />
     </comp>
     <comp lib="0" loc="(740,210)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="le15aac68" />
+      <a name="label" val="instruction_opcode" />
     </comp>
-    <comp loc="(1730,170)" name="c450d1b04" />
+    <comp loc="(1730,170)" name="Data_RAM" />
     <comp lib="0" loc="(1460,210)" name="Tunnel">
       <a name="width" val="32" />
       <a name="label" val="l3849d5cc" />
@@ -827,20 +827,23 @@
     <comp lib="0" loc="(3160,160)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l3a27a5ec" />
+      <a name="label" val="operand_rs" />
     </comp>
     <comp lib="0" loc="(2080,350)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="lba0dd51a" />
     </comp>
+    <comp lib="6" loc="(240,60)" name="Text">
+      <a name="text" val="① 时钟 / 复位 / 取指" />
+    </comp>
     <comp lib="0" loc="(380,560)" name="Tunnel">
       <a name="width" val="6" />
-      <a name="label" val="le15aac68" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(2290,740)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l8a13c964" />
+      <a name="label" val="execute_result" />
     </comp>
     <comp lib="3" loc="(1690,1630)" name="Comparator">
       <a name="width" val="3" />
@@ -851,7 +854,7 @@
     </comp>
     <comp lib="0" loc="(1470,440)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l3a27a5ec" />
+      <a name="label" val="operand_rs" />
     </comp>
     <comp lib="0" loc="(2710,550)" name="Tunnel">
       <a name="facing" val="north" />
@@ -875,15 +878,15 @@
     <comp lib="0" loc="(2400,400)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l8a13c964" />
+      <a name="label" val="execute_result" />
     </comp>
     <comp lib="0" loc="(3890,630)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="l1ef80486" />
+      <a name="label" val="register_write" />
     </comp>
     <comp lib="0" loc="(600,230)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l2e4d97ee" />
+      <a name="label" val="instruction_word" />
     </comp>
     <comp lib="0" loc="(380,440)" name="Tunnel">
       <a name="width" val="5" />
@@ -893,7 +896,7 @@
       <a name="label" val="lc13819e0" />
     </comp>
     <comp lib="0" loc="(270,140)" name="Tunnel">
-      <a name="label" val="le344fab8" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="1" loc="(1480,1330)" name="AND Gate">
       <a name="size" val="30" />
@@ -901,17 +904,17 @@
     </comp>
     <comp lib="0" loc="(2270,230)" name="Tunnel">
       <a name="width" val="32" />
-      <a name="label" val="l8d6eaa94" />
+      <a name="label" val="sequential_address" />
     </comp>
     <comp lib="0" loc="(1280,530)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l50f6b33e" />
+      <a name="label" val="register_data" />
     </comp>
-    <comp loc="(1320,180)" name="cfe4c76c2" />
+    <comp loc="(1320,180)" name="Integer_ALU" />
     <comp lib="0" loc="(1350,640)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="lfa7e9640" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(980,1170)" name="Constant">
       <a name="facing" val="north" />
@@ -931,7 +934,7 @@
       <a name="label" val="l3849d5cc" />
     </comp>
     <comp lib="0" loc="(1030,1100)" name="Tunnel">
-      <a name="label" val="l88b05d03" />
+      <a name="label" val="memory_write" />
     </comp>
     <comp lib="2" loc="(1370,750)" name="Multiplexer">
       <a name="width" val="3" />
@@ -945,11 +948,11 @@
       <a name="facing" val="north" />
       <a name="value" val="0x0" />
     </comp>
-    <comp loc="(450,200)" name="cd2aed2bd" />
+    <comp loc="(450,200)" name="Instruction_ROM" />
     <comp lib="0" loc="(2080,290)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l3a27a5ec" />
+      <a name="label" val="operand_rs" />
     </comp>
     <comp lib="0" loc="(1610,1620)" name="Tunnel">
       <a name="facing" val="east" />
@@ -972,12 +975,12 @@
     </comp>
     <comp lib="0" loc="(1690,260)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="l88b05d03" />
+      <a name="label" val="memory_write" />
     </comp>
     <comp lib="0" loc="(120,690)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l2e4d97ee" />
+      <a name="label" val="instruction_word" />
     </comp>
     <comp lib="0" loc="(900,740)" name="Tunnel">
       <a name="facing" val="east" />
@@ -990,7 +993,7 @@
     <comp lib="0" loc="(1270,1090)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="laa7b6441" />
+      <a name="label" val="operand_rt" />
     </comp>
     <comp lib="2" loc="(1000,750)" name="Multiplexer">
       <a name="enable" val="false" />
@@ -1003,7 +1006,7 @@
     <comp lib="0" loc="(2080,200)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="lb6f809a1" />
+      <a name="label" val="fetch_address" />
     </comp>
     <comp lib="0" loc="(4060,420)" name="Pin">
       <a name="facing" val="west" />
@@ -1023,9 +1026,9 @@
     <comp lib="0" loc="(120,630)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="32" />
-      <a name="label" val="l2e4d97ee" />
+      <a name="label" val="instruction_word" />
     </comp>
-    <comp loc="(1320,410)" name="c738f797a" />
+    <comp loc="(1320,410)" name="Register_File" />
     <comp lib="0" loc="(1400,1100)" name="Tunnel">
       <a name="width" val="32" />
       <a name="label" val="la86060ae" />
@@ -1063,16 +1066,21 @@
       <a name="label" val="l35f24613" />
     </comp>
   </circuit>
-  <circuit name="c3173d1b7">
-    <a name="circuit" val="c3173d1b7" />
+  <circuit name="Program_Counter">
+    <a name="circuit" val="Program_Counter" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="70" rx="4" ry="4" stroke="#000000" stroke-width="2" width="110" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="105" y="40">PC</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">NPC</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="84">PC</text>
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="80" y="112">clk</text>
       <circ-port height="10" pin="550,160" width="10" x="155" y="75" />
       <circ-port height="8" pin="120,180" width="8" x="46" y="76" />
       <circ-port height="8" pin="360,240" width="8" x="76" y="116" />
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="110" y="112">reset</text>
       <circ-port height="8" pin="440,240" width="8" x="106" y="116" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -1098,22 +1106,22 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l35bccf41" />
+      <a name="label" val="PC" />
     </comp>
     <comp lib="0" loc="(360,240)" name="Pin">
       <a name="facing" val="north" />
       <a name="tristate" val="false" />
-      <a name="label" val="l1dd5956b" />
+      <a name="label" val="clk" />
     </comp>
     <comp lib="0" loc="(120,180)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="lf3222f91" />
+      <a name="label" val="NPC" />
     </comp>
     <comp lib="0" loc="(440,240)" name="Pin">
       <a name="facing" val="north" />
       <a name="tristate" val="false" />
-      <a name="label" val="l4400bbb1" />
+      <a name="label" val="reset" />
     </comp>
     <comp lib="0" loc="(160,80)" name="Constant">
       <a name="facing" val="south" />
@@ -1129,13 +1137,16 @@
       <a name="width" val="32" />
     </comp>
   </circuit>
-  <circuit name="cd2aed2bd">
-    <a name="circuit" val="cd2aed2bd" />
+  <circuit name="Instruction_ROM">
+    <a name="circuit" val="Instruction_ROM" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="60" rx="4" ry="4" stroke="#000000" stroke-width="2" width="110" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="105" y="40">IM</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">Addr</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="84">Data</text>
       <circ-port height="8" pin="190,350" width="8" x="46" y="76" />
       <circ-port height="10" pin="600,340" width="10" x="155" y="75" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
@@ -1149,7 +1160,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l5c3d8c6b" />
+      <a name="label" val="Data" />
     </comp>
     <comp lib="4" loc="(530,340)" name="ROM">
       <a name="addrWidth" val="12" />
@@ -1199,7 +1210,7 @@
     <comp lib="0" loc="(190,350)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l0584b0cd" />
+      <a name="label" val="Addr" />
     </comp>
     <comp lib="0" loc="(240,400)" name="Constant">
       <a name="facing" val="north" />
@@ -1207,20 +1218,29 @@
       <a name="value" val="0x3000" />
     </comp>
   </circuit>
-  <circuit name="c21b08734">
-    <a name="circuit" val="c21b08734" />
+  <circuit name="Next_PC">
+    <a name="circuit" val="Next_PC" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="210" rx="4" ry="4" stroke="#000000" stroke-width="2" width="110" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="105" y="40">NPC</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">PC</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">imm16</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">imm26</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="174">rsval</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="204">NPCop</text>
       <circ-port height="8" pin="760,120" width="8" x="46" y="166" />
       <circ-port height="8" pin="580,120" width="8" x="46" y="136" />
       <circ-port height="8" pin="370,120" width="8" x="46" y="106" />
       <circ-port height="8" pin="160,120" width="8" x="46" y="76" />
       <circ-port height="8" pin="940,120" width="8" x="46" y="196" />
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="234">taken</text>
       <circ-port height="8" pin="1150,120" width="8" x="46" y="226" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="84">NPC</text>
       <circ-port height="10" pin="1520,120" width="10" x="155" y="75" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="114">PC4</text>
       <circ-port height="10" pin="1340,120" width="10" x="155" y="105" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -1299,16 +1319,16 @@
     <comp lib="0" loc="(580,120)" name="Pin">
       <a name="width" val="26" />
       <a name="tristate" val="false" />
-      <a name="label" val="l90422eec" />
+      <a name="label" val="imm26" />
     </comp>
     <comp lib="0" loc="(1150,120)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="l8e819c29" />
+      <a name="label" val="taken" />
     </comp>
     <comp lib="0" loc="(160,120)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l4a1f40d0" />
+      <a name="label" val="PC" />
     </comp>
     <comp lib="0" loc="(100,340)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1346,7 +1366,7 @@
     <comp lib="0" loc="(760,120)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l12ce5ba2" />
+      <a name="label" val="rsval" />
     </comp>
     <comp lib="0" loc="(160,410)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1368,7 +1388,7 @@
     <comp lib="0" loc="(1520,120)" name="Pin">
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l85e99173" />
+      <a name="label" val="NPC" />
     </comp>
     <comp lib="2" loc="(1400,900)" name="Multiplexer">
       <a name="select" val="3" />
@@ -1396,7 +1416,7 @@
     <comp lib="0" loc="(940,120)" name="Pin">
       <a name="width" val="3" />
       <a name="tristate" val="false" />
-      <a name="label" val="l1223337a" />
+      <a name="label" val="NPCop" />
     </comp>
     <comp lib="0" loc="(1430,900)" name="Tunnel">
       <a name="width" val="32" />
@@ -1405,7 +1425,7 @@
     <comp lib="0" loc="(1340,120)" name="Pin">
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l5df86437" />
+      <a name="label" val="PC4" />
     </comp>
     <comp lib="0" loc="(60,380)" name="Splitter">
       <a name="incoming" val="32" />
@@ -1472,7 +1492,7 @@
     <comp lib="0" loc="(370,120)" name="Pin">
       <a name="width" val="16" />
       <a name="tristate" val="false" />
-      <a name="label" val="lf50e6be5" />
+      <a name="label" val="imm16" />
     </comp>
     <comp lib="0" loc="(1360,120)" name="Tunnel">
       <a name="width" val="32" />
@@ -1528,15 +1548,19 @@
       <a name="label" val="l4a1f40d0" />
     </comp>
   </circuit>
-  <circuit name="c2b644b47">
-    <a name="circuit" val="c2b644b47" />
+  <circuit name="Extend_Immediate">
+    <a name="circuit" val="Extend_Immediate" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="90" rx="4" ry="4" stroke="#000000" stroke-width="2" width="120" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="110" y="40">EXT</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">imm16</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">EXTop</text>
       <circ-port height="8" pin="410,380" width="8" x="46" y="106" />
       <circ-port height="8" pin="230,90" width="8" x="46" y="76" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="161" y="84">ext32</text>
       <circ-port height="10" pin="480,260" width="10" x="165" y="75" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -1558,7 +1582,7 @@
     <comp lib="0" loc="(230,90)" name="Pin">
       <a name="width" val="16" />
       <a name="tristate" val="false" />
-      <a name="label" val="l14f420a7" />
+      <a name="label" val="imm16" />
     </comp>
     <comp lib="0" loc="(1380,1000)" name="Tunnel">
       <a name="facing" val="north" />
@@ -1618,7 +1642,7 @@
       <a name="facing" val="north" />
       <a name="width" val="3" />
       <a name="tristate" val="false" />
-      <a name="label" val="l5bfa4539" />
+      <a name="label" val="EXTop" />
     </comp>
     <comp lib="0" loc="(60,230)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1629,7 +1653,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="lb165e0b4" />
+      <a name="label" val="ext32" />
     </comp>
     <comp lib="2" loc="(1400,900)" name="Multiplexer">
       <a name="select" val="3" />
@@ -1637,16 +1661,21 @@
       <a name="enable" val="false" />
     </comp>
   </circuit>
-  <circuit name="cfe4c76c2">
-    <a name="circuit" val="cfe4c76c2" />
+  <circuit name="Integer_ALU">
+    <a name="circuit" val="Integer_ALU" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="120" rx="4" ry="4" stroke="#000000" stroke-width="2" width="100" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="100" y="40">ALU</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">A</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">B</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">ALUop</text>
       <circ-port height="8" pin="300,160" width="8" x="46" y="106" />
       <circ-port height="8" pin="180,160" width="8" x="46" y="76" />
       <circ-port height="8" pin="420,160" width="8" x="46" y="136" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="141" y="84">y</text>
       <circ-port height="10" pin="600,160" width="10" x="145" y="75" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -1695,7 +1724,7 @@
     <comp lib="0" loc="(420,160)" name="Pin">
       <a name="width" val="3" />
       <a name="tristate" val="false" />
-      <a name="label" val="lf42db2b1" />
+      <a name="label" val="ALUop" />
     </comp>
     <comp lib="0" loc="(80,430)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1710,7 +1739,7 @@
     <comp lib="0" loc="(600,160)" name="Pin">
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="lef031683" />
+      <a name="label" val="y" />
     </comp>
     <comp lib="3" loc="(150,260)" name="Adder">
       <a name="width" val="32" />
@@ -1722,7 +1751,7 @@
     <comp lib="0" loc="(300,160)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l53fc59b9" />
+      <a name="label" val="B" />
     </comp>
     <comp lib="0" loc="(850,720)" name="Tunnel">
       <a name="facing" val="east" />
@@ -1905,23 +1934,28 @@
     <comp lib="0" loc="(180,160)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l3a359cf5" />
+      <a name="label" val="A" />
     </comp>
     <comp lib="0" loc="(190,160)" name="Tunnel">
       <a name="width" val="32" />
       <a name="label" val="l3a359cf5" />
     </comp>
   </circuit>
-  <circuit name="c32be27ff">
-    <a name="circuit" val="c32be27ff" />
+  <circuit name="Branch_Compare">
+    <a name="circuit" val="Branch_Compare" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="120" rx="4" ry="4" stroke="#000000" stroke-width="2" width="120" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="110" y="40">CMP</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">A</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">B</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">CMPop</text>
       <circ-port height="8" pin="300,170" width="8" x="46" y="106" />
       <circ-port height="8" pin="150,170" width="8" x="46" y="76" />
       <circ-port height="8" pin="430,170" width="8" x="46" y="136" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="161" y="84">taken</text>
       <circ-port height="10" pin="570,170" width="10" x="165" y="75" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -1976,7 +2010,7 @@
     <comp lib="0" loc="(430,170)" name="Pin">
       <a name="width" val="3" />
       <a name="tristate" val="false" />
-      <a name="label" val="la6cc5f26" />
+      <a name="label" val="CMPop" />
     </comp>
     <comp lib="2" loc="(1100,900)" name="Multiplexer">
       <a name="select" val="3" />
@@ -2017,7 +2051,7 @@
     </comp>
     <comp lib="0" loc="(570,170)" name="Pin">
       <a name="output" val="true" />
-      <a name="label" val="lb7019885" />
+      <a name="label" val="taken" />
     </comp>
     <comp lib="0" loc="(1080,1000)" name="Tunnel">
       <a name="facing" val="north" />
@@ -2030,7 +2064,7 @@
     <comp lib="0" loc="(150,170)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l9a3ac353" />
+      <a name="label" val="A" />
     </comp>
     <comp lib="0" loc="(320,170)" name="Tunnel">
       <a name="width" val="32" />
@@ -2053,7 +2087,7 @@
     <comp lib="0" loc="(300,170)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l668db2e9" />
+      <a name="label" val="B" />
     </comp>
     <comp lib="0" loc="(140,350)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2065,21 +2099,31 @@
       <a name="value" val="0x0" />
     </comp>
   </circuit>
-  <circuit name="c738f797a">
-    <a name="circuit" val="c738f797a" />
+  <circuit name="Register_File">
+    <a name="circuit" val="Register_File" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="190" rx="4" ry="4" stroke="#000000" stroke-width="2" width="110" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="105" y="40">GRF</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">A1</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">A2</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">A3</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="174">WD</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="204">WE</text>
       <circ-port height="8" pin="200,230" width="8" x="46" y="196" />
       <circ-port height="8" pin="160,860" width="8" x="46" y="166" />
       <circ-port height="8" pin="220,1040" width="8" x="46" y="136" />
       <circ-port height="8" pin="1320,990" width="8" x="46" y="106" />
       <circ-port height="8" pin="1000,990" width="8" x="46" y="76" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="84">RD1</text>
       <circ-port height="10" pin="1050,810" width="10" x="155" y="75" />
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="114">RD2</text>
       <circ-port height="10" pin="1370,810" width="10" x="155" y="105" />
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="80" y="232">clk</text>
       <circ-port height="8" pin="200,170" width="8" x="76" y="236" />
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="110" y="232">reset</text>
       <circ-port height="8" pin="200,200" width="8" x="106" y="236" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -2476,7 +2520,7 @@
     <wire from="(640,470)" to="(650,470)" />
     <comp lib="0" loc="(1080,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(320,850)" name="Tunnel">
       <a name="width" val="32" />
@@ -2490,7 +2534,7 @@
       <a name="facing" val="north" />
       <a name="width" val="5" />
       <a name="tristate" val="false" />
-      <a name="label" val="led8dbb4d" />
+      <a name="label" val="A1" />
     </comp>
     <comp lib="4" loc="(260,280)" name="Register">
       <a name="width" val="32" />
@@ -2509,7 +2553,7 @@
     </comp>
     <comp lib="0" loc="(700,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(420,980)" name="Tunnel">
       <a name="width" val="32" />
@@ -2521,7 +2565,7 @@
     </comp>
     <comp lib="0" loc="(1120,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(700,790)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2554,7 +2598,7 @@
     </comp>
     <comp lib="0" loc="(420,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="4" loc="(960,460)" name="Register">
       <a name="width" val="32" />
@@ -2574,7 +2618,7 @@
     </comp>
     <comp lib="0" loc="(1220,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="2" loc="(200,860)" name="Demultiplexer">
       <a name="select" val="5" />
@@ -2584,7 +2628,7 @@
     </comp>
     <comp lib="0" loc="(420,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1280,930)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2655,11 +2699,11 @@
     </comp>
     <comp lib="0" loc="(520,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(240,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1040,280)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2668,14 +2712,14 @@
     </comp>
     <comp lib="0" loc="(840,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="4" loc="(400,280)" name="Register">
       <a name="width" val="32" />
     </comp>
     <comp lib="0" loc="(200,230)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="la1ffcd4c" />
+      <a name="label" val="WE" />
     </comp>
     <comp lib="0" loc="(1040,550)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2693,7 +2737,7 @@
     </comp>
     <comp lib="0" loc="(240,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(760,280)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2726,7 +2770,7 @@
     </comp>
     <comp lib="0" loc="(1220,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,840)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2752,11 +2796,11 @@
     </comp>
     <comp lib="0" loc="(800,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(660,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(490,420)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2779,11 +2823,11 @@
     </comp>
     <comp lib="0" loc="(1120,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(560,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1220,800)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2792,11 +2836,11 @@
     </comp>
     <comp lib="0" loc="(200,200)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="reset" />
     </comp>
     <comp lib="0" loc="(200,170)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="clk" />
     </comp>
     <comp lib="0" loc="(420,920)" name="Tunnel">
       <a name="width" val="32" />
@@ -2804,7 +2848,7 @@
     </comp>
     <comp lib="0" loc="(1260,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(490,330)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2872,7 +2916,7 @@
     </comp>
     <comp lib="0" loc="(980,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(620,370)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2894,7 +2938,7 @@
     </comp>
     <comp lib="0" loc="(800,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1280,890)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2944,7 +2988,7 @@
     </comp>
     <comp lib="0" loc="(380,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(700,730)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2957,15 +3001,15 @@
     </comp>
     <comp lib="0" loc="(660,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(520,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,820)" name="Tunnel">
       <a name="facing" val="east" />
@@ -2983,11 +3027,11 @@
     </comp>
     <comp lib="0" loc="(1260,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(520,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1260,280)" name="Tunnel">
       <a name="width" val="32" />
@@ -3000,7 +3044,7 @@
     </comp>
     <comp lib="0" loc="(1260,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(320,760)" name="Tunnel">
       <a name="width" val="32" />
@@ -3046,7 +3090,7 @@
     </comp>
     <comp lib="0" loc="(380,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(320,730)" name="Tunnel">
       <a name="width" val="32" />
@@ -3061,11 +3105,11 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l94331d42" />
+      <a name="label" val="RD2" />
     </comp>
     <comp lib="0" loc="(840,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(900,800)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3078,7 +3122,7 @@
     </comp>
     <comp lib="0" loc="(700,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(340,550)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3087,11 +3131,11 @@
     </comp>
     <comp lib="0" loc="(700,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(840,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(700,370)" name="Tunnel">
       <a name="width" val="32" />
@@ -3113,7 +3157,7 @@
     </comp>
     <comp lib="0" loc="(660,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1050,420)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3172,15 +3216,15 @@
     </comp>
     <comp lib="0" loc="(800,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1080,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(940,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(560,280)" name="Tunnel">
       <a name="width" val="32" />
@@ -3215,7 +3259,7 @@
     </comp>
     <comp lib="0" loc="(420,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="4" loc="(680,460)" name="Register">
       <a name="width" val="32" />
@@ -3232,14 +3276,14 @@
     <comp lib="0" loc="(160,860)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l87b5ec8f" />
+      <a name="label" val="WD" />
     </comp>
     <comp lib="4" loc="(820,550)" name="Register">
       <a name="width" val="32" />
     </comp>
     <comp lib="0" loc="(1080,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1280,850)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3255,7 +3299,7 @@
     </comp>
     <comp lib="0" loc="(980,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(320,970)" name="Tunnel">
       <a name="width" val="32" />
@@ -3267,7 +3311,7 @@
     </comp>
     <comp lib="0" loc="(520,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(900,460)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3276,7 +3320,7 @@
     </comp>
     <comp lib="0" loc="(940,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,880)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3285,7 +3329,7 @@
     </comp>
     <comp lib="0" loc="(980,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(480,280)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3299,7 +3343,7 @@
     </comp>
     <comp lib="0" loc="(940,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="4" loc="(820,370)" name="Register">
       <a name="width" val="32" />
@@ -3338,7 +3382,7 @@
     </comp>
     <comp lib="0" loc="(240,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1280,810)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3349,11 +3393,11 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="l1f842b50" />
+      <a name="label" val="RD1" />
     </comp>
     <comp lib="0" loc="(560,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(320,1000)" name="Tunnel">
       <a name="width" val="32" />
@@ -3392,7 +3436,7 @@
     </comp>
     <comp lib="0" loc="(240,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(420,770)" name="Tunnel">
       <a name="width" val="32" />
@@ -3405,14 +3449,14 @@
     </comp>
     <comp lib="0" loc="(280,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(100,1120)" name="Tunnel">
       <a name="label" val="le6210faf" />
     </comp>
     <comp lib="0" loc="(560,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="4" loc="(1240,460)" name="Register">
       <a name="width" val="32" />
@@ -3444,7 +3488,7 @@
     </comp>
     <comp lib="0" loc="(280,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(520,750)" name="Tunnel">
       <a name="width" val="32" />
@@ -3452,7 +3496,7 @@
     </comp>
     <comp lib="0" loc="(980,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(420,370)" name="Tunnel">
       <a name="width" val="32" />
@@ -3464,7 +3508,7 @@
     </comp>
     <comp lib="0" loc="(280,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1220,860)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3473,7 +3517,7 @@
     </comp>
     <comp lib="0" loc="(1260,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1120,280)" name="Tunnel">
       <a name="width" val="32" />
@@ -3496,14 +3540,14 @@
     </comp>
     <comp lib="0" loc="(660,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(840,370)" name="Tunnel">
       <a name="width" val="32" />
       <a name="label" val="l3f037eaf" />
     </comp>
     <comp lib="0" loc="(210,170)" name="Tunnel">
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1120,460)" name="Tunnel">
       <a name="width" val="32" />
@@ -3517,11 +3561,11 @@
       <a name="facing" val="north" />
       <a name="width" val="5" />
       <a name="tristate" val="false" />
-      <a name="label" val="l5029110e" />
+      <a name="label" val="A2" />
     </comp>
     <comp lib="0" loc="(1120,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="4" loc="(960,280)" name="Register">
       <a name="width" val="32" />
@@ -3533,7 +3577,7 @@
     </comp>
     <comp lib="0" loc="(1120,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(630,510)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3550,11 +3594,11 @@
     </comp>
     <comp lib="0" loc="(420,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1220,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(800,720)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3580,7 +3624,7 @@
       <a name="label" val="l68dc0973" />
     </comp>
     <comp lib="0" loc="(210,200)" name="Tunnel">
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(1280,770)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3594,7 +3638,7 @@
     </comp>
     <comp lib="0" loc="(840,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(520,900)" name="Tunnel">
       <a name="width" val="32" />
@@ -3638,7 +3682,7 @@
     </comp>
     <comp lib="0" loc="(800,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,700)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3647,7 +3691,7 @@
     </comp>
     <comp lib="0" loc="(1080,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="4" loc="(540,280)" name="Register">
       <a name="width" val="32" />
@@ -3690,7 +3734,7 @@
     </comp>
     <comp lib="0" loc="(700,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="2" loc="(1340,810)" name="Multiplexer">
       <a name="select" val="5" />
@@ -3699,11 +3743,11 @@
     </comp>
     <comp lib="0" loc="(940,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(380,590)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(1220,760)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3726,11 +3770,11 @@
     </comp>
     <comp lib="0" loc="(280,320)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(560,410)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l7baf533e" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(200,550)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3741,7 +3785,7 @@
       <a name="facing" val="north" />
       <a name="width" val="5" />
       <a name="tristate" val="false" />
-      <a name="label" val="l5cc23c7d" />
+      <a name="label" val="A3" />
     </comp>
     <comp lib="0" loc="(770,600)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3754,21 +3798,28 @@
     </comp>
     <comp lib="0" loc="(380,500)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l1eb452e1" />
+      <a name="label" val="cpu_clock" />
     </comp>
   </circuit>
-  <circuit name="c450d1b04">
-    <a name="circuit" val="c450d1b04" />
+  <circuit name="Data_RAM">
+    <a name="circuit" val="Data_RAM" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="130" rx="4" ry="4" stroke="#000000" stroke-width="2" width="110" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="105" y="40">DM</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">Addr</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">WD</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">WE</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="151" y="84">Data</text>
       <circ-port height="8" pin="410,100" width="8" x="46" y="136" />
       <circ-port height="8" pin="730,100" width="8" x="46" y="106" />
       <circ-port height="8" pin="570,100" width="8" x="46" y="76" />
       <circ-port height="10" pin="890,100" width="10" x="155" y="75" />
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="80" y="172">clk</text>
       <circ-port height="8" pin="150,100" width="8" x="76" y="176" />
+      <text font-family="SansSerif" font-size="9" text-anchor="middle" x="110" y="172">reset</text>
       <circ-port height="8" pin="290,100" width="8" x="106" y="176" />
       <circ-anchor facing="east" height="6" width="6" x="47" y="47" />
     </appear>
@@ -3788,13 +3839,13 @@
     <wire from="(410,270)" to="(450,270)" />
     <comp lib="0" loc="(410,340)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="lddcfabd7" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(310,100)" name="Tunnel">
-      <a name="label" val="lddcfabd7" />
+      <a name="label" val="cpu_reset" />
     </comp>
     <comp lib="0" loc="(170,100)" name="Tunnel">
-      <a name="label" val="l0b35ac71" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(300,340)" name="Tunnel">
       <a name="facing" val="north" />
@@ -3806,7 +3857,7 @@
     </comp>
     <comp lib="0" loc="(340,340)" name="Tunnel">
       <a name="facing" val="north" />
-      <a name="label" val="l0b35ac71" />
+      <a name="label" val="cpu_clock" />
     </comp>
     <comp lib="0" loc="(240,290)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3819,12 +3870,12 @@
     </comp>
     <comp lib="0" loc="(150,100)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="l0b35ac71" />
+      <a name="label" val="clk" />
     </comp>
     <comp lib="0" loc="(730,100)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l5e1e5e8f" />
+      <a name="label" val="WD" />
     </comp>
     <comp lib="0" loc="(750,100)" name="Tunnel">
       <a name="width" val="32" />
@@ -3833,7 +3884,7 @@
     <comp lib="0" loc="(570,100)" name="Pin">
       <a name="width" val="32" />
       <a name="tristate" val="false" />
-      <a name="label" val="l55abf66e" />
+      <a name="label" val="Addr" />
     </comp>
     <comp lib="0" loc="(150,290)" name="Tunnel">
       <a name="facing" val="east" />
@@ -3848,11 +3899,11 @@
     <comp lib="0" loc="(890,100)" name="Pin">
       <a name="output" val="true" />
       <a name="width" val="32" />
-      <a name="label" val="lb8c1f9a2" />
+      <a name="label" val="Data" />
     </comp>
     <comp lib="0" loc="(290,100)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="lddcfabd7" />
+      <a name="label" val="reset" />
     </comp>
     <comp lib="0" loc="(590,100)" name="Tunnel">
       <a name="width" val="32" />
@@ -3863,7 +3914,7 @@
     </comp>
     <comp lib="0" loc="(410,100)" name="Pin">
       <a name="tristate" val="false" />
-      <a name="label" val="l5789bd32" />
+      <a name="label" val="WE" />
     </comp>
     <comp lib="0" loc="(150,290)" name="Splitter">
       <a name="fanout" val="3" />
@@ -3901,13 +3952,29 @@
       <a name="bit31" val="2" />
     </comp>
   </circuit>
-  <circuit name="cc35bf212">
-    <a name="circuit" val="cc35bf212" />
+  <circuit name="Instruction_Decode">
+    <a name="circuit" val="Instruction_Decode" />
     <a name="clabel" val="" />
     <a name="clabelup" val="east" />
     <a name="clabelfont" val="SansSerif plain 12" />
     <appear>
       <rect fill="none" height="381" rx="4" ry="4" stroke="#000000" stroke-width="2" width="170" x="50" y="50" />
+      <text font-family="SansSerif" font-size="15" text-anchor="middle" x="135" y="40">Controller</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="84">opcode</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="114">funct</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="start" x="59" y="144">rt</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="84">grf_we</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="114">dm_we</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="144">grf_we_cond</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="174">grf_addr_sel</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="204">grf_wdata_sel</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="234">alu_a_sel</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="264">alu_b_sel</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="294">alu_op</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="324">ext_op</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="354">npc_op</text>
+      <text font-family="SansSerif" font-size="10" text-anchor="end" x="211" y="384">cmp_op</text>
+      <text font-family="SansSerif" font-size="12" text-anchor="middle" x="199" y="413">itype</text>
       <circ-port height="10" pin="3310,110" width="10" x="215" y="75" />
       <circ-port height="8" pin="110,130" width="8" x="46" y="76" />
       <circ-port height="8" pin="310,130" width="8" x="46" y="106" />
@@ -4230,6 +4297,12 @@
     <comp lib="1" loc="(2110,570)" name="OR Gate">
       <a name="inputs" val="6" />
     </comp>
+    <comp lib="6" loc="(1900,985)" name="Text">
+      <a name="text" val="EXT_SIGN = addiu | lw | sw" />
+    </comp>
+    <comp lib="6" loc="(700,235)" name="Text">
+      <a name="text" val="grf_we = addu | subu | jalr | addiu | xori | lui | ori | lw | jal" />
+    </comp>
     <comp lib="1" loc="(2110,1050)" name="OR Gate">
       <a name="inputs" val="8" />
     </comp>
@@ -4268,11 +4341,14 @@
     <comp lib="0" loc="(2130,1050)" name="Tunnel">
       <a name="label" val="l031963a4" />
     </comp>
+    <comp lib="6" loc="(700,755)" name="Text">
+      <a name="text" val="grf_we_cond = movn" />
+    </comp>
     <comp lib="0" loc="(3530,430)" name="Pin">
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l8edeab39" />
+      <a name="label" val="grf_addr_sel" />
     </comp>
     <comp lib="0" loc="(1530,1530)" name="Tunnel">
       <a name="label" val="l297e89c7" />
@@ -4323,7 +4399,7 @@
     <comp lib="0" loc="(3310,210)" name="Pin">
       <a name="facing" val="west" />
       <a name="output" val="true" />
-      <a name="label" val="l16f8a582" />
+      <a name="label" val="grf_we_cond" />
     </comp>
     <comp lib="0" loc="(700,1260)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4350,7 +4426,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="lf76958db" />
+      <a name="label" val="alu_op" />
     </comp>
     <comp lib="0" loc="(1900,1010)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4359,6 +4435,9 @@
     <comp lib="0" loc="(70,1010)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="l3db805de" />
+    </comp>
+    <comp lib="6" loc="(1900,755)" name="Text">
+      <a name="text" val="ALU_SLL = 0" />
     </comp>
     <comp lib="1" loc="(910,570)" name="OR Gate">
       <a name="inputs" val="6" />
@@ -4375,6 +4454,9 @@
     </comp>
     <comp lib="0" loc="(1440,560)" name="Constant">
       <a name="value" val="0x0" />
+    </comp>
+    <comp lib="6" loc="(700,1235)" name="Text">
+      <a name="text" val="GRF_ADDR_RA = jal" />
     </comp>
     <comp lib="0" loc="(2560,350)" name="Constant">
       <a name="value" val="0x0" />
@@ -4406,13 +4488,19 @@
     <comp lib="0" loc="(70,420)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(1360,1270)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
     <comp lib="0" loc="(3390,540)" name="Constant">
       <a name="facing" val="north" />
+    </comp>
+    <comp lib="6" loc="(2500,995)" name="Text">
+      <a name="text" val="CMP_B_NZ = movn" />
+    </comp>
+    <comp lib="6" loc="(1900,1475)" name="Text">
+      <a name="text" val="NPC_JR = jr | jalr" />
     </comp>
     <comp lib="0" loc="(2040,560)" name="Constant">
       <a name="value" val="0x0" />
@@ -4427,7 +4515,7 @@
     <comp lib="0" loc="(70,360)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(1300,1020)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4453,7 +4541,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l8bca94f8" />
+      <a name="label" val="ext_op" />
     </comp>
     <comp lib="0" loc="(3390,790)" name="Constant">
       <a name="facing" val="north" />
@@ -4543,7 +4631,7 @@
     <comp lib="0" loc="(510,130)" name="Pin">
       <a name="width" val="5" />
       <a name="tristate" val="false" />
-      <a name="label" val="l3740344d" />
+      <a name="label" val="rt" />
     </comp>
     <comp lib="0" loc="(170,210)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4584,7 +4672,7 @@
     <comp lib="0" loc="(70,780)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(3230,670)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4611,6 +4699,12 @@
       <a name="value" val="0x0" />
     </comp>
     <comp lib="0" loc="(3230,1650)" name="Constant" />
+    <comp lib="6" loc="(2500,275)" name="Text">
+      <a name="text" val="NPC_BRANCH = beq | bne" />
+    </comp>
+    <comp lib="6" loc="(1300,755)" name="Text">
+      <a name="text" val="ALU_A_SA = 0" />
+    </comp>
     <comp lib="0" loc="(1900,1260)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="l51de7c59" />
@@ -4621,7 +4715,7 @@
     <comp lib="0" loc="(70,660)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(310,320)" name="Constant">
       <a name="width" val="12" />
@@ -4645,7 +4739,7 @@
     <comp lib="0" loc="(3310,110)" name="Pin">
       <a name="facing" val="west" />
       <a name="output" val="true" />
-      <a name="label" val="lb3c8888d" />
+      <a name="label" val="grf_we" />
     </comp>
     <comp lib="1" loc="(910,330)" name="OR Gate">
       <a name="inputs" val="14" />
@@ -4668,13 +4762,13 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l986a7ab2" />
+      <a name="label" val="npc_op" />
     </comp>
     <comp lib="0" loc="(190,790)" name="Tunnel">
       <a name="label" val="l9dd547eb" />
     </comp>
     <comp lib="0" loc="(930,330)" name="Tunnel">
-      <a name="label" val="lb3c8888d" />
+      <a name="label" val="register_write" />
     </comp>
     <comp lib="0" loc="(2640,1060)" name="Constant">
       <a name="value" val="0x0" />
@@ -4691,7 +4785,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l74a02e93" />
+      <a name="label" val="alu_b_sel" />
     </comp>
     <comp lib="0" loc="(3390,2040)" name="Constant">
       <a name="facing" val="north" />
@@ -4699,6 +4793,9 @@
     <comp lib="0" loc="(2500,300)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="l7ea7d6ba" />
+    </comp>
+    <comp lib="6" loc="(3210,1835)" name="Text">
+      <a name="text" val="npc_op  0=SEQ 1=JAL(j/jal) 2=JR 3=BRANCH" />
     </comp>
     <comp lib="0" loc="(760,830)" name="Constant">
       <a name="value" val="0x0" />
@@ -4723,6 +4820,9 @@
       <a name="label" val="lab48c493" />
     </comp>
     <comp lib="2" loc="(3410,1430)" name="Priority Encoder" />
+    <comp lib="6" loc="(1300,1235)" name="Text">
+      <a name="text" val="ALU_SUB = subu" />
+    </comp>
     <comp lib="0" loc="(1440,340)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
@@ -4735,6 +4835,9 @@
     <comp lib="0" loc="(700,1040)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(1900,275)" name="Text">
+      <a name="text" val="ALU_LUI = lui" />
+    </comp>
     <comp lib="0" loc="(1440,580)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
@@ -4744,11 +4847,23 @@
     <comp lib="0" loc="(1960,830)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(1300,1475)" name="Text">
+      <a name="text" val="ALU_XOR = xori" />
+    </comp>
     <comp lib="0" loc="(1440,1300)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(110,70)" name="Text">
+      <a name="text" val="控制器：① 认指令   ② 归类   ③ 编号" />
+    </comp>
+    <comp lib="6" loc="(3210,1585)" name="Text">
+      <a name="text" val="ext_op  0=ZERO 1=SIGN" />
+    </comp>
     <comp lib="0" loc="(1440,1560)" name="Constant">
       <a name="value" val="0x0" />
+    </comp>
+    <comp lib="6" loc="(700,1475)" name="Text">
+      <a name="text" val="GRF_WDATA_DM = lw" />
     </comp>
     <comp lib="0" loc="(3230,650)" name="Constant" />
     <comp lib="3" loc="(410,610)" name="Comparator">
@@ -4759,7 +4874,7 @@
     </comp>
     <comp lib="0" loc="(3210,160)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="l95c4b562" />
+      <a name="label" val="memory_write" />
     </comp>
     <comp lib="3" loc="(410,430)" name="Comparator">
       <a name="width" val="12" />
@@ -4770,7 +4885,7 @@
     <comp lib="0" loc="(110,130)" name="Pin">
       <a name="width" val="6" />
       <a name="tristate" val="false" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="opcode" />
     </comp>
     <comp lib="0" loc="(2040,820)" name="Constant">
       <a name="value" val="0x0" />
@@ -4782,6 +4897,9 @@
       <a name="facing" val="east" />
       <a name="label" val="lf223f7f3" />
     </comp>
+    <comp lib="6" loc="(3210,585)" name="Text">
+      <a name="text" val="grf_wdata_sel  0=ALU 1=DM 2=PC4 3=RD1" />
+    </comp>
     <comp lib="0" loc="(1900,780)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
@@ -4791,6 +4909,9 @@
     </comp>
     <comp lib="3" loc="(170,550)" name="Comparator">
       <a name="width" val="6" />
+    </comp>
+    <comp lib="6" loc="(700,70)" name="Text">
+      <a name="text" val="OR 门空脚一脚一个 0（错开两列）：加指令删掉那个 0，原地放隧道；编码器空脚直接悬空" />
     </comp>
     <comp lib="0" loc="(2500,540)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4822,7 +4943,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l9cb909ab" />
+      <a name="label" val="alu_a_sel" />
     </comp>
     <comp lib="0" loc="(3350,1660)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4845,6 +4966,12 @@
     <comp lib="0" loc="(190,1020)" name="Tunnel">
       <a name="label" val="l940e736f" />
     </comp>
+    <comp lib="6" loc="(3210,1335)" name="Text">
+      <a name="text" val="alu_op  0=ADD 1=SUB 2=XOR 3=LUI 4=OR 5=SLL" />
+    </comp>
+    <comp lib="6" loc="(1300,275)" name="Text">
+      <a name="text" val="GRF_WDATA_PC4 = jal | jalr" />
+    </comp>
     <comp lib="0" loc="(310,360)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="12" />
@@ -4866,6 +4993,9 @@
       <a name="facing" val="east" />
       <a name="label" val="l4afae898" />
     </comp>
+    <comp lib="6" loc="(3210,2085)" name="Text">
+      <a name="text" val="cmp_op  0=NONE 1=EQ 2=NE 3=B_NZ" />
+    </comp>
     <comp lib="3" loc="(170,430)" name="Comparator">
       <a name="width" val="6" />
     </comp>
@@ -4878,6 +5008,9 @@
     <comp lib="0" loc="(2560,1030)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(700,975)" name="Text">
+      <a name="text" val="GRF_ADDR_RD = addu | subu | jalr | movn" />
+    </comp>
     <comp lib="0" loc="(70,800)" name="Constant">
       <a name="width" val="6" />
       <a name="value" val="0x23" />
@@ -4886,7 +5019,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l81fd7094" />
+      <a name="label" val="grf_wdata_sel" />
     </comp>
     <comp lib="0" loc="(1360,830)" name="Constant">
       <a name="value" val="0x0" />
@@ -4920,6 +5053,9 @@
       <a name="inputs" val="6" />
     </comp>
     <comp lib="2" loc="(3410,1930)" name="Priority Encoder" />
+    <comp lib="6" loc="(3210,1085)" name="Text">
+      <a name="text" val="alu_b_sel  0=RD2 1=EXT" />
+    </comp>
     <comp lib="0" loc="(700,280)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="la9c124b2" />
@@ -4944,6 +5080,9 @@
       <a name="facing" val="east" />
       <a name="label" val="l5ac5d4bb" />
     </comp>
+    <comp lib="6" loc="(2500,515)" name="Text">
+      <a name="text" val="CMP_EQ = beq" />
+    </comp>
     <comp lib="0" loc="(930,1050)" name="Tunnel">
       <a name="label" val="lb1c6c77b" />
     </comp>
@@ -4961,7 +5100,7 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l4d740f54" />
+      <a name="label" val="cmp_op" />
     </comp>
     <comp lib="0" loc="(800,270)" name="Tunnel">
       <a name="facing" val="east" />
@@ -4991,7 +5130,7 @@
       <a name="value" val="0x0" />
     </comp>
     <comp lib="0" loc="(930,570)" name="Tunnel">
-      <a name="label" val="l95c4b562" />
+      <a name="label" val="memory_write" />
     </comp>
     <comp lib="0" loc="(1360,550)" name="Constant">
       <a name="value" val="0x0" />
@@ -5002,14 +5141,17 @@
     <comp lib="0" loc="(70,840)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(140,130)" name="Tunnel">
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(1530,1290)" name="Tunnel">
       <a name="label" val="lf66102a3" />
+    </comp>
+    <comp lib="6" loc="(2500,755)" name="Text">
+      <a name="text" val="CMP_NE = bne" />
     </comp>
     <comp lib="0" loc="(3350,410)" name="Tunnel">
       <a name="facing" val="east" />
@@ -5024,7 +5166,7 @@
     <comp lib="0" loc="(310,130)" name="Pin">
       <a name="width" val="6" />
       <a name="tristate" val="false" />
-      <a name="label" val="l9cff675a" />
+      <a name="label" val="funct" />
     </comp>
     <comp lib="1" loc="(2710,1050)" name="OR Gate">
       <a name="inputs" val="6" />
@@ -5032,7 +5174,7 @@
     <comp lib="0" loc="(70,540)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(2640,820)" name="Constant">
       <a name="value" val="0x0" />
@@ -5061,7 +5203,7 @@
     <comp lib="0" loc="(170,240)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(840,1560)" name="Constant">
       <a name="value" val="0x0" />
@@ -5069,10 +5211,13 @@
     <comp lib="0" loc="(70,300)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="3" loc="(170,610)" name="Comparator">
       <a name="width" val="6" />
+    </comp>
+    <comp lib="6" loc="(3150,80)" name="Text">
+      <a name="text" val="1 位控制信号（不用编码器）" />
     </comp>
     <comp lib="0" loc="(70,620)" name="Constant">
       <a name="width" val="6" />
@@ -5113,6 +5258,9 @@
     <comp lib="0" loc="(1360,1510)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(1300,515)" name="Text">
+      <a name="text" val="GRF_WDATA_RD1 = movn" />
+    </comp>
     <comp lib="0" loc="(760,1510)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
@@ -5149,7 +5297,7 @@
     <comp lib="0" loc="(3310,160)" name="Pin">
       <a name="facing" val="west" />
       <a name="output" val="true" />
-      <a name="label" val="l95c4b562" />
+      <a name="label" val="dm_we" />
     </comp>
     <comp lib="0" loc="(840,400)" name="Constant">
       <a name="value" val="0x0" />
@@ -5185,6 +5333,9 @@
     <comp lib="0" loc="(1400,1060)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="lc37af3e8" />
+    </comp>
+    <comp lib="6" loc="(3210,835)" name="Text">
+      <a name="text" val="alu_a_sel  0=RD1 1=SA" />
     </comp>
     <comp lib="0" loc="(190,370)" name="Tunnel">
       <a name="label" val="ld4b6d0e6" />
@@ -5230,13 +5381,16 @@
     <comp lib="0" loc="(840,820)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
+    <comp lib="6" loc="(1900,1235)" name="Text">
+      <a name="text" val="NPC_JAL = j | jal" />
+    </comp>
     <comp lib="3" loc="(410,310)" name="Comparator">
       <a name="width" val="12" />
     </comp>
     <comp lib="0" loc="(70,600)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(2040,1040)" name="Constant">
       <a name="value" val="0x0" />
@@ -5246,6 +5400,9 @@
     </comp>
     <comp lib="3" loc="(170,670)" name="Comparator">
       <a name="width" val="6" />
+    </comp>
+    <comp lib="6" loc="(1300,975)" name="Text">
+      <a name="text" val="ALU_B_EXT = addiu | xori | lui | ori | lw | sw" />
     </comp>
     <comp lib="0" loc="(2560,590)" name="Constant">
       <a name="value" val="0x0" />
@@ -5257,10 +5414,16 @@
       <a name="facing" val="east" />
       <a name="label" val="l940e736f" />
     </comp>
+    <comp lib="6" loc="(1900,515)" name="Text">
+      <a name="text" val="ALU_OR = ori" />
+    </comp>
     <comp lib="2" loc="(3410,680)" name="Priority Encoder" />
     <comp lib="0" loc="(3350,1430)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="label" val="lea49c7e6" />
+    </comp>
+    <comp lib="6" loc="(3210,300)" name="Text">
+      <a name="text" val="③ 编码器：0 号脚常接 1 = 默认档" />
     </comp>
     <comp lib="0" loc="(3350,1160)" name="Tunnel">
       <a name="facing" val="east" />
@@ -5269,7 +5432,7 @@
     <comp lib="0" loc="(70,480)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(310,420)" name="Tunnel">
       <a name="facing" val="east" />
@@ -5319,6 +5482,9 @@
       <a name="width" val="12" />
       <a name="label" val="lb91d7383" />
     </comp>
+    <comp lib="6" loc="(3210,335)" name="Text">
+      <a name="text" val="grf_addr_sel  0=RT 1=RD 2=RA($31)" />
+    </comp>
     <comp lib="0" loc="(760,550)" name="Constant">
       <a name="value" val="0x0" />
     </comp>
@@ -5335,7 +5501,7 @@
     <comp lib="0" loc="(70,720)" name="Tunnel">
       <a name="facing" val="east" />
       <a name="width" val="6" />
-      <a name="label" val="la3728992" />
+      <a name="label" val="instruction_opcode" />
     </comp>
     <comp lib="0" loc="(3390,1290)" name="Constant">
       <a name="facing" val="north" />
@@ -5361,7 +5527,10 @@
       <a name="facing" val="west" />
       <a name="output" val="true" />
       <a name="width" val="3" />
-      <a name="label" val="l118fc204" />
+      <a name="label" val="itype" />
+    </comp>
+    <comp lib="6" loc="(700,515)" name="Text">
+      <a name="text" val="dm_we = sw" />
     </comp>
     <comp lib="2" loc="(3410,2180)" name="Priority Encoder" />
     <comp lib="0" loc="(3350,680)" name="Tunnel">
@@ -5370,7 +5539,7 @@
     </comp>
     <comp lib="0" loc="(3210,110)" name="Tunnel">
       <a name="facing" val="east" />
-      <a name="label" val="lb3c8888d" />
+      <a name="label" val="register_write" />
     </comp>
     <comp lib="1" loc="(2710,330)" name="OR Gate">
       <a name="inputs" val="6" />
